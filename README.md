@@ -27,6 +27,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 3946 | Maximum Number of Items From Sale I | Dynamic Programming | Medium |
 | 29 | Divide Two Integers | Bit Manipulation | Medium |
 | 3947 | Maximum Number of Items From Sale II | Greedy, Sorting, Number Theory | Medium |
+| 30 | Substring with Concatenation of All Words | Sliding Window / Hash Map | Hard |
+| 2076 | Process Restricted Friend Requests | Union Find / Graph | Hard |
 
 ## Language
 
@@ -105,6 +107,11 @@ More solutions will be added as I solve new problems.
 
 - **29. Divide Two Integers** — `29_Divide_Two_Integers.py` — Bit Manipulation — Medium
 - **3947. Maximum Number of Items From Sale II** — `3947_Maximum_Number_of_Items_From_Sale_II.py` — Greedy, Sorting, Number Theory — Medium
+
+## Solutions Added — November 29, 2026
+
+- **30. Substring with Concatenation of All Words** — `30_Substring_With_Concatenation_of_All_Words.py` — Sliding Window / Hash Map — Hard
+- **2076. Process Restricted Friend Requests** — `2076_Process_Restricted_Friend_Requests.py` — Union Find / Graph — Hard
 
 *Note: Times above are local file modification times (IST), not verified LeetCode submission timestamps.*
 
