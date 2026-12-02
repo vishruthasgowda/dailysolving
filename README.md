@@ -31,6 +31,10 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 2076 | Process Restricted Friend Requests | Union Find / Graph | Hard |
 | 31 | Next Permutation | Array / Two Pointers | Medium |
 | 1357 | Apply Discount Every n Orders | Hash Map / Design | Medium |
+| 32 | Longest Valid Parentheses | Stack | Hard |
+| 1201 | Ugly Number III | Binary Search / Math | Medium |
+| 33 | Search in Rotated Sorted Array | Binary Search | Medium |
+| 1202 | Smallest String With Swaps | Union Find (DSU) | Medium |
 
 ## Language
 
@@ -58,11 +62,6 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 - Maintain consistent coding practice and GitHub contributions.
 
 More solutions will be added as I solve new problems.
-
-## Solutions Added — November 30, 2026
-
-- **31. Next Permutation** — `31.py` — Array / Two Pointers — Medium
-- **1357. Apply Discount Every n Orders** — `1357.py` — Hash Map / Design — Medium
 
 ## Profiles
 
