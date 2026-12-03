@@ -12,29 +12,31 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 22 | Generate Parentheses | Backtracking | Medium |
 | 23 | Merge k Sorted Lists | Heap / Linked List | Hard |
 | 24 | Swap Nodes in Pairs | Linked List | Medium |
+| 25 | Reverse Nodes in k-Group | Linked List | Hard |
+| 26 | Remove Duplicates from Sorted Array | Two Pointers | Easy |
+| 27 | Remove Element | Two Pointers | Easy |
+| 28 | Find the Index of the First Occurrence in a String | String | Easy |
+| 29 | Divide Two Integers | Bit Manipulation | Medium |
+| 30 | Substring with Concatenation of All Words | Sliding Window / Hash Map | Hard |
+| 31 | Next Permutation | Array / Two Pointers | Medium |
+| 32 | Longest Valid Parentheses | Stack | Hard |
+| 33 | Search in Rotated Sorted Array | Binary Search | Medium |
+| 34 | Find First and Last Position of Element in Sorted Array | Binary Search | Medium |
 | 1352 | Product of the Last K Numbers | Prefix Product | Medium |
+| 1357 | Apply Discount Every n Orders | Hash Map / Design | Medium |
+| 1201 | Ugly Number III | Binary Search / Math | Medium |
+| 1202 | Smallest String With Swaps | Union Find (DSU) | Medium |
+| 1203 | Sort Items by Groups Respecting Dependencies | Topological Sort / Graph | Hard |
+| 2076 | Process Restricted Friend Requests | Union Find / Graph | Hard |
 | 2124 | Check if All A's Appears Before All B's | Strings | Easy |
 | 2567 | Minimum Score by Changing Two Elements | Sorting / Greedy | Medium |
 | 3041 | Maximize Consecutive Elements in an Array After Modification | Dynamic Programming | Hard |
 | 3331 | Find Subtree Sizes After Changes | Trees / DFS | Medium |
-| 25 | Reverse Nodes in k-Group | Linked List | Hard |
-| 3411 | Maximum Subarray With Equal Products | Array, Math | Easy |
-| 26 | Remove Duplicates from Sorted Array | Two Pointers | Easy |
-| 3934 | Smallest Unique Subarray | Suffix Array / LCP | Hard |
-| 27 | Remove Element | Two Pointers | Easy |
 | 3360 | Stone Removal Game | Math / Simulation | Easy |
-| 28 | Find the Index of the First Occurrence in a String | String | Easy |
+| 3411 | Maximum Subarray With Equal Products | Array / Math | Easy |
+| 3934 | Smallest Unique Subarray | Suffix Array / LCP | Hard |
 | 3946 | Maximum Number of Items From Sale I | Dynamic Programming | Medium |
-| 29 | Divide Two Integers | Bit Manipulation | Medium |
-| 3947 | Maximum Number of Items From Sale II | Greedy, Sorting, Number Theory | Medium |
-| 30 | Substring with Concatenation of All Words | Sliding Window / Hash Map | Hard |
-| 2076 | Process Restricted Friend Requests | Union Find / Graph | Hard |
-| 31 | Next Permutation | Array / Two Pointers | Medium |
-| 1357 | Apply Discount Every n Orders | Hash Map / Design | Medium |
-| 32 | Longest Valid Parentheses | Stack | Hard |
-| 1201 | Ugly Number III | Binary Search / Math | Medium |
-| 33 | Search in Rotated Sorted Array | Binary Search | Medium |
-| 1202 | Smallest String With Swaps | Union Find (DSU) | Medium |
+| 3947 | Maximum Number of Items From Sale II | Greedy / Sorting / Number Theory | Medium |
 
 ## Language
 
