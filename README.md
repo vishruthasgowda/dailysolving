@@ -37,6 +37,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 3934 | Smallest Unique Subarray | Suffix Array / LCP | Hard |
 | 3946 | Maximum Number of Items From Sale I | Dynamic Programming | Medium |
 | 3947 | Maximum Number of Items From Sale II | Greedy / Sorting / Number Theory | Medium |
+| 35 | Search Insert Position | Binary Search | Easy |
+| 3884 | First Matching Character From Both Ends | String | Easy |
 
 ## Language
 
