@@ -39,6 +39,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 3947 | Maximum Number of Items From Sale II | Greedy / Sorting / Number Theory | Medium |
 | 35 | Search Insert Position | Binary Search | Easy |
 | 3884 | First Matching Character From Both Ends | String | Easy |
+| 36 | Valid Sudoku | Hash Table | Medium |
+| 3561 | Resulting String After Adjacent Removals | Stack, String | Medium |
 
 ## Language
 
