@@ -41,6 +41,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 3884 | First Matching Character From Both Ends | String | Easy |
 | 36 | Valid Sudoku | Hash Table | Medium |
 | 3561 | Resulting String After Adjacent Removals | Stack, String | Medium |
+| 37 | Sudoku Solver | Backtracking | Hard |
+| 2097 | Valid Arrangement of Pairs | Graph, Eulerian Path | Hard |
 
 ## Language
 
