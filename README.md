@@ -43,6 +43,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 3561 | Resulting String After Adjacent Removals | Stack, String | Medium |
 | 37 | Sudoku Solver | Backtracking | Hard |
 | 2097 | Valid Arrangement of Pairs | Graph, Eulerian Path | Hard |
+| 38 | Count and Say | String | Medium |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Greedy | Medium |
 
 ## Language
 
