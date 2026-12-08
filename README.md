@@ -45,6 +45,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 2097 | Valid Arrangement of Pairs | Graph, Eulerian Path | Hard |
 | 38 | Count and Say | String | Medium |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Greedy | Medium |
+| 39 | Combination Sum | Backtracking | Medium |
+| 2256 | Minimum Average Difference | Prefix Sum | Medium |
 
 ## Language
 
