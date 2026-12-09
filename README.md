@@ -47,6 +47,8 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | Greedy | Medium |
 | 39 | Combination Sum | Backtracking | Medium |
 | 2256 | Minimum Average Difference | Prefix Sum | Medium |
+| 40 | Combination Sum II | Backtracking | Medium |
+| 2301 | Match Substring After Replacement | String Matching | Hard |
 
 ## Language
 
