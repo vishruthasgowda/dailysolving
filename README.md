@@ -48,7 +48,9 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 39 | Combination Sum | Backtracking | Medium |
 | 2256 | Minimum Average Difference | Prefix Sum | Medium |
 | 40 | Combination Sum II | Backtracking | Medium |
+| 41 | First Missing Positive | Array / Cyclic Sort | Hard |
 | 2301 | Match Substring After Replacement | String Matching | Hard |
+| 2295 | Replace Elements in an Array | Array / Hash Map | Medium |
 
 ## Language
 
