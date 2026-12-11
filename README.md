@@ -50,7 +50,9 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 40 | Combination Sum II | Backtracking | Medium |
 | 41 | First Missing Positive | Array / Cyclic Sort | Hard |
 | 2301 | Match Substring After Replacement | String Matching | Hard |
-| 2295 | Replace Elements in an Array | Array / Hash Map | Medium |\n| 42 | Trapping Rain Water | Two Pointers | Hard |\n| 3983 | Subsequence After One Replacement | Dynamic Programming / Greedy | Medium |
+| 2295 | Replace Elements in an Array | Array / Hash Map | Medium |
+| 42 | Trapping Rain Water | Two Pointers | Hard |
+| 3983 | Subsequence After One Replacement | Dynamic Programming | Medium |
 
 ## Language
 
