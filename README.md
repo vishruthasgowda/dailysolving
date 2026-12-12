@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A growing collection of **Python 3 solutions** to LeetCode problems. This repository documents my ongoing practice in data structures, algorithms, and problem solving.
+A curated collection of **47 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -8,90 +8,119 @@ A growing collection of **Python 3 solutions** to LeetCode problems. This reposi
   <a href="https://github.com/vishruthasgowda/dailysolving/actions"><img src="https://img.shields.io/github/actions/workflow/status/vishruthasgowda/dailysolving/validate-python.yml?branch=main&label=checks&style=flat" alt="Python checks"></a>
 </p>
 
-## Overview
+## Repository Overview
 
-| Detail | Information |
-|---|---|
+| Metric | Value |
+|---|---:|
+| Total solutions | **47** |
 | Language | Python 3 |
 | Platform | LeetCode |
-| Solutions | 47 Python files currently in the repository |
-| Format | One file per problem |
+| Organization | Topic-wise folders |
+| File naming | Problem number and kebab-case title |
 
-## Solutions
+## Repository Structure
 
-Files are linked using their **actual repository paths**, so each link opens the corresponding solution.
+```text
+dailysolving/
+├── Arrays/
+├── Backtracking/
+├── Binary-Search/
+├── Bit-Manipulation/
+├── Design/
+├── Disjoint-Set-Union/
+├── Dynamic-Programming/
+├── Graphs/
+├── Greedy/
+├── Hashing/
+├── Heap/
+├── Linked-List/
+├── Math/
+├── Prefix-Sum/
+├── Sliding-Window/
+├── Sorting/
+├── Stack/
+├── Strings/
+├── Trees/
+├── Two-Pointers/
+├── .github/workflows/
+├── pyproject.toml
+├── solved-problems.csv
+└── README.md
+```
 
-| Problem | File |
-|---|---|
-| [Remove Nth Node From End](19_Remove_Nth_Node_From_End.py) | `19_Remove_Nth_Node_From_End.py` |
-| [Valid Parentheses](20_Valid_Parentheses.py) | `20_Valid_Parentheses.py` |
-| [Merge Two Sorted Lists](21_Merge_Two_Sorted_Lists.py) | `21_Merge_Two_Sorted_Lists.py` |
-| [Generate Parentheses](22_Generate_Parentheses.py) | `22_Generate_Parentheses.py` |
-| [Merge K Sorted Lists](23_Merge_K_Sorted_Lists.py) | `23_Merge_K_Sorted_Lists.py` |
-| [Swap Nodes In Pairs](24_Swap_Nodes_in_Pairs.py) | `24_Swap_Nodes_in_Pairs.py` |
-| [Reverse Nodes In K Group](25_Reverse_Nodes_in_K_Group.py) | `25_Reverse_Nodes_in_K_Group.py` |
-| [Remove Duplicates From Sorted Array](26_remove_duplicates_from_sorted_array.py) | `26_remove_duplicates_from_sorted_array.py` |
-| [Remove Element](27_Remove_Element.py) | `27_Remove_Element.py` |
-| [Find Index Of First Occurrence](28_find_index_of_first_occurrence.py) | `28_find_index_of_first_occurrence.py` |
-| [Divide Two Integers](29_Divide_Two_Integers.py) | `29_Divide_Two_Integers.py` |
-| [Substring With Concatenation Of All Words](30_Substring_With_Concatenation_of_All_Words.py) | `30_Substring_With_Concatenation_of_All_Words.py` |
-| [](31.py) | `31.py` |
-| [Search In Rotated Sorted Array](33_search_in_rotated_sorted_array.py) | `33_search_in_rotated_sorted_array.py` |
-| [](34.py) | `34.py` |
-| [](35.py) | `35.py` |
-| [Valid Sudoku](36_Valid_Sudoku.py) | `36_Valid_Sudoku.py` |
-| [](37.py) | `37.py` |
-| [](38.py) | `38.py` |
-| [](39.py) | `39.py` |
-| [](40.py) | `40.py` |
-| [](41.py) | `41.py` |
-| [](42.py) | `42.py` |
-| [](43.py) | `43.py` |
-| [Smallest String With Swaps](1202_smallest_string_with_swaps.py) | `1202_smallest_string_with_swaps.py` |
-| [](1203.py) | `1203.py` |
-| [Product Of The Last K Numbers](1352_Product_of_the_Last_K_Numbers.py) | `1352_Product_of_the_Last_K_Numbers.py` |
-| [](1357.py) | `1357.py` |
-| [Process Restricted Friend Requests](2076_Process_Restricted_Friend_Requests.py) | `2076_Process_Restricted_Friend_Requests.py` |
-| [](2086.py) | `2086.py` |
-| [](2097.py) | `2097.py` |
-| [Check String](2124_Check_String.py) | `2124_Check_String.py` |
-| [](2256.py) | `2256.py` |
-| [](2295.py) | `2295.py` |
-| [](2301.py) | `2301.py` |
-| [Minimum Score By Changing Two Elements](2567_Minimum_Score_By_Changing_Two_Elements.py) | `2567_Minimum_Score_By_Changing_Two_Elements.py` |
-| [Maximize Consecutive Elements](3041_Maximize_Consecutive_Elements.py) | `3041_Maximize_Consecutive_Elements.py` |
-| [Find Subtree Sizes After Changes](3331_Find_Subtree_Sizes_After_Changes.py) | `3331_Find_Subtree_Sizes_After_Changes.py` |
-| [Stone Removal Game](3360_Stone_Removal_Game.py) | `3360_Stone_Removal_Game.py` |
-| [Maximum Subarray With Equal Products](3411_Maximum_Subarray_With_Equal_Products.py) | `3411_Maximum_Subarray_With_Equal_Products.py` |
-| [Resulting String After Adjacent Removals](3561_Resulting_String_After_Adjacent_Removals.py) | `3561_Resulting_String_After_Adjacent_Removals.py` |
-| [](3732.py) | `3732.py` |
-| [](3884.py) | `3884.py` |
-| [Smallest Unique Subarray](3934_smallest_unique_subarray.py) | `3934_smallest_unique_subarray.py` |
-| [Maximum Number Of Items From Sale I](3946_maximum_number_of_items_from_sale_i.py) | `3946_maximum_number_of_items_from_sale_i.py` |
-| [Maximum Number Of Items From Sale II](3947_Maximum_Number_of_Items_From_Sale_II.py) | `3947_Maximum_Number_of_Items_From_Sale_II.py` |
-| [](3983.py) | `3983.py` |
+## Complete Solutions Index
 
-## Run locally
+| # | Problem | Topic | Language | Solution |
+|---:|---|---|---|---|
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked-List | Python | [View](Linked-List/0019-remove-nth-node-from-end-of-list.py) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Python | [View](Stack/0020-valid-parentheses.py) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked-List | Python | [View](Linked-List/0021-merge-two-sorted-lists.py) |
+| 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Backtracking | Python | [View](Backtracking/0022-generate-parentheses.py) |
+| 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Heap | Python | [View](Heap/0023-merge-k-sorted-lists.py) |
+| 24 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Linked-List | Python | [View](Linked-List/0024-swap-nodes-in-pairs.py) |
+| 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Linked-List | Python | [View](Linked-List/0025-reverse-nodes-in-k-group.py) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Arrays | Python | [View](Arrays/0026-remove-duplicates-from-sorted-array.py) |
+| 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Arrays | Python | [View](Arrays/0027-remove-element.py) |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Strings | Python | [View](Strings/0028-find-the-index-of-the-first-occurrence-in-a-string.py) |
+| 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Bit-Manipulation | Python | [View](Bit-Manipulation/0029-divide-two-integers.py) |
+| 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Sliding-Window | Python | [View](Sliding-Window/0030-substring-with-concatenation-of-all-words.py) |
+| 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Arrays | Python | [View](Arrays/0031-next-permutation.py) |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Binary-Search | Python | [View](Binary-Search/0033-search-in-rotated-sorted-array.py) |
+| 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Binary-Search | Python | [View](Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array.py) |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Binary-Search | Python | [View](Binary-Search/0035-search-insert-position.py) |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays | Python | [View](Arrays/0036-valid-sudoku.py) |
+| 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Backtracking | Python | [View](Backtracking/0037-sudoku-solver.py) |
+| 38 | [Count and Say](https://leetcode.com/problems/count-and-say/) | Strings | Python | [View](Strings/0038-count-and-say.py) |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Backtracking | Python | [View](Backtracking/0039-combination-sum.py) |
+| 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Backtracking | Python | [View](Backtracking/0040-combination-sum-ii.py) |
+| 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Arrays | Python | [View](Arrays/0041-first-missing-positive.py) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two-Pointers | Python | [View](Two-Pointers/0042-trapping-rain-water.py) |
+| 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Math | Python | [View](Math/0043-multiply-strings.py) |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/1202-smallest-string-with-swaps.py) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Graphs | Python | [View](Graphs/1203-sort-items-by-groups-respecting-dependencies.py) |
+| 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Design | Python | [View](Design/1352-product-of-the-last-k-numbers.py) |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Python | [View](Design/1357-apply-discount-every-n-orders.py) |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/2076-process-restricted-friend-requests.py) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Greedy | Python | [View](Greedy/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Graphs | Python | [View](Graphs/2097-valid-arrangement-of-pairs.py) |
+| 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-a-s-appears-before-all-b-s/) | Strings | Python | [View](Strings/2124-check-if-all-as-appears-before-all-bs.py) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Prefix-Sum | Python | [View](Prefix-Sum/2256-minimum-average-difference.py) |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Hashing | Python | [View](Hashing/2295-replace-elements-in-an-array.py) |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Strings | Python | [View](Strings/2301-match-substring-after-replacement.py) |
+| 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | Python | [View](Sorting/2567-minimum-score-by-changing-two-elements.py) |
+| 3041 | [Maximize Consecutive Elements in an Array](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array/) | Greedy | Python | [View](Greedy/3041-maximize-consecutive-elements-in-an-array.py) |
+| 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Trees | Python | [View](Trees/3331-find-subtree-sizes-after-changes.py) |
+| 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Math | Python | [View](Math/3360-stone-removal-game.py) |
+| 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Arrays | Python | [View](Arrays/3411-maximum-subarray-with-equal-products.py) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Strings | Python | [View](Strings/3561-resulting-string-after-adjacent-removals.py) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays | Python | [View](Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Strings | Python | [View](Strings/3884-first-matching-character-from-both-ends.py) |
+| 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Arrays | Python | [View](Arrays/3934-smallest-unique-subarray.py) |
+| 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Greedy | Python | [View](Greedy/3946-maximum-number-of-items-from-sale-i.py) |
+| 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | Python | [View](Greedy/3947-maximum-number-of-items-from-sale-ii.py) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3983-subsequence-after-one-replacement.py) |
 
-Clone the repository and open the solution you want to review:
+## Run Locally
 
 ```bash
 git clone https://github.com/vishruthasgowda/dailysolving.git
 cd dailysolving
-python 42.py
+python Arrays/0041-first-missing-positive.py
 ```
 
-Replace `42.py` with the required filename. Most files use the LeetCode `Solution` class format; provide test inputs or a small test harness when running them locally.
+Replace the example path with the solution you want to run. Most files use the LeetCode `Solution` class format, so provide test inputs or a small test harness when running locally.
 
-## Validation
+## Code Quality
 
-A GitHub Actions workflow checks the Python files for syntax errors whenever code is pushed or a pull request is opened.
+- Python files are formatted with [Black](https://black.readthedocs.io/).
+- Repository formatting settings are maintained in `pyproject.toml`.
+- GitHub Actions validates Python syntax on pushes and pull requests.
 
 ## Profiles
 
-- [LeetCode](https://leetcode.com/u/BBE2c9tBiL/)
-- [GitHub](https://github.com/vishruthasgowda)
+- [LeetCode Profile](https://leetcode.com/u/BBE2c9tBiL/)
+- [GitHub Profile](https://github.com/vishruthasgowda)
 
 ---
 
-*Learning through consistency, one problem at a time.*
+*Consistent practice. Clear solutions. Continuous improvement.*

@@ -1,0 +1,48 @@
+problem_number,problem_title,topic,language,solution_path
+19,"Remove Nth Node From End of List",Linked-List,Python,Linked-List/0019-remove-nth-node-from-end-of-list.py
+20,"Valid Parentheses",Stack,Python,Stack/0020-valid-parentheses.py
+21,"Merge Two Sorted Lists",Linked-List,Python,Linked-List/0021-merge-two-sorted-lists.py
+22,"Generate Parentheses",Backtracking,Python,Backtracking/0022-generate-parentheses.py
+23,"Merge k Sorted Lists",Heap,Python,Heap/0023-merge-k-sorted-lists.py
+24,"Swap Nodes in Pairs",Linked-List,Python,Linked-List/0024-swap-nodes-in-pairs.py
+25,"Reverse Nodes in k-Group",Linked-List,Python,Linked-List/0025-reverse-nodes-in-k-group.py
+26,"Remove Duplicates from Sorted Array",Arrays,Python,Arrays/0026-remove-duplicates-from-sorted-array.py
+27,"Remove Element",Arrays,Python,Arrays/0027-remove-element.py
+28,"Find the Index of the First Occurrence in a String",Strings,Python,Strings/0028-find-the-index-of-the-first-occurrence-in-a-string.py
+29,"Divide Two Integers",Bit-Manipulation,Python,Bit-Manipulation/0029-divide-two-integers.py
+30,"Substring with Concatenation of All Words",Sliding-Window,Python,Sliding-Window/0030-substring-with-concatenation-of-all-words.py
+31,"Next Permutation",Arrays,Python,Arrays/0031-next-permutation.py
+33,"Search in Rotated Sorted Array",Binary-Search,Python,Binary-Search/0033-search-in-rotated-sorted-array.py
+34,"Find First and Last Position of Element in Sorted Array",Binary-Search,Python,Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array.py
+35,"Search Insert Position",Binary-Search,Python,Binary-Search/0035-search-insert-position.py
+36,"Valid Sudoku",Arrays,Python,Arrays/0036-valid-sudoku.py
+37,"Sudoku Solver",Backtracking,Python,Backtracking/0037-sudoku-solver.py
+38,"Count and Say",Strings,Python,Strings/0038-count-and-say.py
+39,"Combination Sum",Backtracking,Python,Backtracking/0039-combination-sum.py
+40,"Combination Sum II",Backtracking,Python,Backtracking/0040-combination-sum-ii.py
+41,"First Missing Positive",Arrays,Python,Arrays/0041-first-missing-positive.py
+42,"Trapping Rain Water",Two-Pointers,Python,Two-Pointers/0042-trapping-rain-water.py
+43,"Multiply Strings",Math,Python,Math/0043-multiply-strings.py
+1202,"Smallest String With Swaps",Disjoint-Set-Union,Python,Disjoint-Set-Union/1202-smallest-string-with-swaps.py
+1203,"Sort Items by Groups Respecting Dependencies",Graphs,Python,Graphs/1203-sort-items-by-groups-respecting-dependencies.py
+1352,"Product of the Last K Numbers",Design,Python,Design/1352-product-of-the-last-k-numbers.py
+1357,"Apply Discount Every n Orders",Design,Python,Design/1357-apply-discount-every-n-orders.py
+2076,"Process Restricted Friend Requests",Disjoint-Set-Union,Python,Disjoint-Set-Union/2076-process-restricted-friend-requests.py
+2086,"Minimum Number of Food Buckets to Feed the Hamsters",Greedy,Python,Greedy/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py
+2097,"Valid Arrangement of Pairs",Graphs,Python,Graphs/2097-valid-arrangement-of-pairs.py
+2124,"Check if All A's Appears Before All B's",Strings,Python,Strings/2124-check-if-all-as-appears-before-all-bs.py
+2256,"Minimum Average Difference",Prefix-Sum,Python,Prefix-Sum/2256-minimum-average-difference.py
+2295,"Replace Elements in an Array",Hashing,Python,Hashing/2295-replace-elements-in-an-array.py
+2301,"Match Substring After Replacement",Strings,Python,Strings/2301-match-substring-after-replacement.py
+2567,"Minimum Score by Changing Two Elements",Sorting,Python,Sorting/2567-minimum-score-by-changing-two-elements.py
+3041,"Maximize Consecutive Elements in an Array",Greedy,Python,Greedy/3041-maximize-consecutive-elements-in-an-array.py
+3331,"Find Subtree Sizes After Changes",Trees,Python,Trees/3331-find-subtree-sizes-after-changes.py
+3360,"Stone Removal Game",Math,Python,Math/3360-stone-removal-game.py
+3411,"Maximum Subarray With Equal Products",Arrays,Python,Arrays/3411-maximum-subarray-with-equal-products.py
+3561,"Resulting String After Adjacent Removals",Strings,Python,Strings/3561-resulting-string-after-adjacent-removals.py
+3732,"Maximum Product of Three Elements After One Replacement",Arrays,Python,Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py
+3884,"First Matching Character From Both Ends",Strings,Python,Strings/3884-first-matching-character-from-both-ends.py
+3934,"Smallest Unique Subarray",Arrays,Python,Arrays/3934-smallest-unique-subarray.py
+3946,"Maximum Number of Items From Sale I",Greedy,Python,Greedy/3946-maximum-number-of-items-from-sale-i.py
+3947,"Maximum Number of Items From Sale II",Greedy,Python,Greedy/3947-maximum-number-of-items-from-sale-ii.py
+3983,"Subsequence After One Replacement",Dynamic-Programming,Python,Dynamic-Programming/3983-subsequence-after-one-replacement.py
