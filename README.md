@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **47 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **48 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **47 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **47** |
+| Total solutions | **48** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -52,6 +52,7 @@ dailysolving/
 
 | # | Problem | Topic | Language | Solution |
 |---:|---|---|---|---|
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding-Window | Python | [View](Sliding-Window/0003-longest-substring-without-repeating-characters.py) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked-List | Python | [View](Linked-List/0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Python | [View](Stack/0020-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked-List | Python | [View](Linked-List/0021-merge-two-sorted-lists.py) |
