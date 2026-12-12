@@ -1,5 +1,6 @@
 import heapq
 
+
 class Solution:
     def mergeKLists(self, lists):
         heap = []

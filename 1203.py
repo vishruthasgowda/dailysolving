@@ -1,5 +1,7 @@
 class Solution:
-    def sortItems(self, n: int, m: int, group: List[int], beforeItems: List[List[int]]) -> List[int]:
+    def sortItems(
+        self, n: int, m: int, group: List[int], beforeItems: List[List[int]]
+    ) -> List[int]:
         from collections import defaultdict, deque
 
         # Assign a unique group to every ungrouped item

@@ -1,8 +1,7 @@
-
 class Solution:
     def isValid(self, s: str) -> bool:
         stack = []
-        mapping = {')': '(', '}': '{', ']': '['}
+        mapping = {")": "(", "}": "{", "]": "["}
 
         for ch in s:
             if ch in mapping:

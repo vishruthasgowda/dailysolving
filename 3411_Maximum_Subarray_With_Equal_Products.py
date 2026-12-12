@@ -1,6 +1,6 @@
-
 from math import gcd, lcm
 from typing import List
+
 
 class Solution:
     def maxLength(self, nums: List[int]) -> int:

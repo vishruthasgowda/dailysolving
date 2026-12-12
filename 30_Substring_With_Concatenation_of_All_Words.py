@@ -17,21 +17,21 @@ class Solution:
             seen = {}
 
             for j in range(i, len(s) - word_len + 1, word_len):
-                word = s[j:j + word_len]
+                word = s[j : j + word_len]
 
                 if word in word_freq:
                     seen[word] = seen.get(word, 0) + 1
                     count += 1
 
                     while seen[word] > word_freq[word]:
-                        left_word = s[left:left + word_len]
+                        left_word = s[left : left + word_len]
                         seen[left_word] -= 1
                         left += word_len
                         count -= 1
 
                     if count == word_count:
                         result.append(left)
-                        left_word = s[left:left + word_len]
+                        left_word = s[left : left + word_len]
                         seen[left_word] -= 1
                         left += word_len
                         count -= 1

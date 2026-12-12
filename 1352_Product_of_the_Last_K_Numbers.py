@@ -13,4 +13,4 @@ class ProductOfNumbers:
         if k >= len(self.prefix):
             return 0
 
-        return self.prefix[-1] // self.prefix[-k-1]
+        return self.prefix[-1] // self.prefix[-k - 1]

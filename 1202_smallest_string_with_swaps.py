@@ -1,4 +1,3 @@
-
 class Solution:
     def smallestStringWithSwaps(self, s: str, pairs: List[List[int]]) -> str:
         n = len(s)
@@ -40,4 +39,4 @@ class Solution:
             for i, char in zip(sorted(indices), chars):
                 result[i] = char
 
-        return ''.join(result)
+        return "".join(result)

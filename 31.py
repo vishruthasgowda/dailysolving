@@ -13,4 +13,4 @@ class Solution:
 
             nums[i], nums[j] = nums[j], nums[i]
 
-        nums[i + 1:] = reversed(nums[i + 1:])
+        nums[i + 1 :] = reversed(nums[i + 1 :])

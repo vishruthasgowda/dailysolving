@@ -1,5 +1,5 @@
-
 from typing import List
+
 
 class Solution:
     def maxSelectedElements(self, nums: List[int]) -> int:
@@ -11,4 +11,3 @@ class Solution:
             dp[x] = dp.get(x - 1, 0) + 1
 
         return max(dp.values())
-

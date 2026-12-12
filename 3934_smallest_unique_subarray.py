@@ -1,4 +1,3 @@
-
 class Solution:
     def smallestUniqueSubarray(self, nums: List[int]) -> int:
         n = len(nums)
@@ -12,25 +11,16 @@ class Solution:
 
         # Build suffix array
         while k < n:
-            sa.sort(key=lambda i: (
-                rank[i],
-                rank[i + k] if i + k < n else -1
-            ))
+            sa.sort(key=lambda i: (rank[i], rank[i + k] if i + k < n else -1))
 
             new_rank = [0] * n
 
             for j in range(1, n):
                 a, b = sa[j - 1], sa[j]
 
-                prev = (
-                    rank[a],
-                    rank[a + k] if a + k < n else -1
-                )
+                prev = (rank[a], rank[a + k] if a + k < n else -1)
 
-                curr = (
-                    rank[b],
-                    rank[b + k] if b + k < n else -1
-                )
+                curr = (rank[b], rank[b + k] if b + k < n else -1)
 
                 new_rank[b] = new_rank[a] + (prev != curr)
 
@@ -58,8 +48,7 @@ class Solution:
 
             j = sa[r - 1]
 
-            while (i + h < n and j + h < n
-                   and nums[i + h] == nums[j + h]):
+            while i + h < n and j + h < n and nums[i + h] == nums[j + h]:
                 h += 1
 
             lcp[r] = h
@@ -71,10 +60,7 @@ class Solution:
         ans = n
 
         for r in range(n):
-            common = max(
-                lcp[r],
-                lcp[r + 1] if r + 1 < n else 0
-            )
+            common = max(lcp[r], lcp[r + 1] if r + 1 < n else 0)
 
             length = common + 1
 

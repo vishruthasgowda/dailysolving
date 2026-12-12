@@ -1,5 +1,6 @@
 from typing import List
 
+
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
         a = b = 0  # two largest absolute values (a >= b)

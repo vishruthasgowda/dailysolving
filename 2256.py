@@ -3,7 +3,7 @@ class Solution:
         n = len(nums)
         total = sum(nums)
         left_sum = 0
-        min_diff = float('inf')
+        min_diff = float("inf")
         result = 0
 
         for i in range(n):
