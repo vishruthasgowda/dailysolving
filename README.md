@@ -52,7 +52,9 @@ My Python solutions to LeetCode problems, organized by problem number and topic.
 | 2301 | Match Substring After Replacement | String Matching | Hard |
 | 2295 | Replace Elements in an Array | Array / Hash Map | Medium |
 | 42 | Trapping Rain Water | Two Pointers | Hard |
+| 43 | Multiply Strings | String / Math | Medium |
 | 3983 | Subsequence After One Replacement | Dynamic Programming | Medium |
+| 3732 | Maximum Product of Three Elements After One Replacement | Greedy / Array | Medium |
 
 ## Language
 
