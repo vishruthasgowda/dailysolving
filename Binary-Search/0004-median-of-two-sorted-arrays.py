@@ -14,11 +14,11 @@ class Solution:
             partition1 = (low + high) // 2
             partition2 = (m + n + 1) // 2 - partition1
 
-            maxLeft1 = float('-inf') if partition1 == 0 else nums1[partition1 - 1]
-            minRight1 = float('inf') if partition1 == m else nums1[partition1]
+            maxLeft1 = float("-inf") if partition1 == 0 else nums1[partition1 - 1]
+            minRight1 = float("inf") if partition1 == m else nums1[partition1]
 
-            maxLeft2 = float('-inf') if partition2 == 0 else nums2[partition2 - 1]
-            minRight2 = float('inf') if partition2 == n else nums2[partition2]
+            maxLeft2 = float("-inf") if partition2 == 0 else nums2[partition2 - 1]
+            minRight2 = float("inf") if partition2 == n else nums2[partition2]
 
             if maxLeft1 <= minRight2 and maxLeft2 <= minRight1:
 

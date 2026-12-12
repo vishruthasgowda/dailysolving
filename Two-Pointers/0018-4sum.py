@@ -1,4 +1,3 @@
-
 class Solution:
     def fourSum(self, nums: List[int], target: int) -> List[List[int]]:
 
@@ -24,9 +23,7 @@ class Solution:
                     total = nums[i] + nums[j] + nums[left] + nums[right]
 
                     if total == target:
-                        result.append([
-                            nums[i], nums[j], nums[left], nums[right]
-                        ])
+                        result.append([nums[i], nums[j], nums[left], nums[right]])
 
                         left += 1
                         right -= 1

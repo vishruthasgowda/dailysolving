@@ -11,9 +11,7 @@ class Solution:
         abc = lcm(ab, c)
 
         def count(x):
-            return (x // a + x // b + x // c
-                    - x // ab - x // bc - x // ac
-                    + x // abc)
+            return x // a + x // b + x // c - x // ab - x // bc - x // ac + x // abc
 
         left, right = 1, min(a, b, c) * n
 

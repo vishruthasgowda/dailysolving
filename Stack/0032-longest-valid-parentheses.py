@@ -4,7 +4,7 @@ class Solution:
         max_len = 0
 
         for i in range(len(s)):
-            if s[i] == '(':
+            if s[i] == "(":
                 stack.append(i)
             else:
                 stack.pop()

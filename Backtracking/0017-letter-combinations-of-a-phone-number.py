@@ -1,4 +1,3 @@
-
 class Solution:
     def letterCombinations(self, digits: str) -> list[str]:
 
@@ -13,7 +12,7 @@ class Solution:
             "6": "mno",
             "7": "pqrs",
             "8": "tuv",
-            "9": "wxyz"
+            "9": "wxyz",
         }
 
         result = []
