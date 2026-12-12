@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **48 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **71 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **48 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **48** |
+| Total solutions | **71** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -52,7 +52,24 @@ dailysolving/
 
 | # | Problem | Topic | Language | Solution |
 |---:|---|---|---|---|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hashing | Python | [View](Hashing/0001-two-sum.py) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Linked-List | Python | [View](Linked-List/0002-add-two-numbers.py) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding-Window | Python | [View](Sliding-Window/0003-longest-substring-without-repeating-characters.py) |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Binary-Search | Python | [View](Binary-Search/0004-median-of-two-sorted-arrays.py) |
+| 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Strings | Python | [View](Strings/0005-longest-palindromic-substring.py) |
+| 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Strings | Python | [View](Strings/0006-zigzag-conversion.py) |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Math | Python | [View](Math/0007-reverse-integer.py) |
+| 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Strings | Python | [View](Strings/0008-string-to-integer-atoi.py) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Math | Python | [View](Math/0009-palindrome-number.py) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Dynamic-Programming | Python | [View](Dynamic-Programming/0010-regular-expression-matching.py) |
+| 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two-Pointers | Python | [View](Two-Pointers/0011-container-with-most-water.py) |
+| 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Math | Python | [View](Math/0012-integer-to-roman.py) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Math | Python | [View](Math/0013-roman-to-integer.py) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Strings | Python | [View](Strings/0014-longest-common-prefix.py) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Two-Pointers | Python | [View](Two-Pointers/0015-3sum.py) |
+| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Two-Pointers | Python | [View](Two-Pointers/0016-3sum-closest.py) |
+| 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Backtracking | Python | [View](Backtracking/0017-letter-combinations-of-a-phone-number.py) |
+| 18 | [4Sum](https://leetcode.com/problems/4sum/) | Two-Pointers | Python | [View](Two-Pointers/0018-4sum.py) |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked-List | Python | [View](Linked-List/0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Python | [View](Stack/0020-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked-List | Python | [View](Linked-List/0021-merge-two-sorted-lists.py) |
@@ -66,6 +83,7 @@ dailysolving/
 | 29 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Bit-Manipulation | Python | [View](Bit-Manipulation/0029-divide-two-integers.py) |
 | 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Sliding-Window | Python | [View](Sliding-Window/0030-substring-with-concatenation-of-all-words.py) |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Arrays | Python | [View](Arrays/0031-next-permutation.py) |
+| 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Stack | Python | [View](Stack/0032-longest-valid-parentheses.py) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Binary-Search | Python | [View](Binary-Search/0033-search-in-rotated-sorted-array.py) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Binary-Search | Python | [View](Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array.py) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Binary-Search | Python | [View](Binary-Search/0035-search-insert-position.py) |
@@ -77,6 +95,9 @@ dailysolving/
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Arrays | Python | [View](Arrays/0041-first-missing-positive.py) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two-Pointers | Python | [View](Two-Pointers/0042-trapping-rain-water.py) |
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Math | Python | [View](Math/0043-multiply-strings.py) |
+| 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
+| 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
+| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/1202-smallest-string-with-swaps.py) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Graphs | Python | [View](Graphs/1203-sort-items-by-groups-respecting-dependencies.py) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Design | Python | [View](Design/1352-product-of-the-last-k-numbers.py) |
@@ -89,12 +110,14 @@ dailysolving/
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Hashing | Python | [View](Hashing/2295-replace-elements-in-an-array.py) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Strings | Python | [View](Strings/2301-match-substring-after-replacement.py) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Sorting | Python | [View](Sorting/2567-minimum-score-by-changing-two-elements.py) |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Strings | Python | [View](Strings/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py) |
 | 3041 | [Maximize Consecutive Elements in an Array](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array/) | Greedy | Python | [View](Greedy/3041-maximize-consecutive-elements-in-an-array.py) |
 | 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Trees | Python | [View](Trees/3331-find-subtree-sizes-after-changes.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Math | Python | [View](Math/3360-stone-removal-game.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Arrays | Python | [View](Arrays/3411-maximum-subarray-with-equal-products.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Strings | Python | [View](Strings/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays | Python | [View](Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py) |
+| 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Arrays | Python | [View](Arrays/3736-minimum-moves-to-equal-array-elements-iii.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Strings | Python | [View](Strings/3884-first-matching-character-from-both-ends.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Arrays | Python | [View](Arrays/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Greedy | Python | [View](Greedy/3946-maximum-number-of-items-from-sale-i.py) |

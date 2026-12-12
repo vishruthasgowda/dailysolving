@@ -1,4 +1,22 @@
 problem_number,problem_title,topic,language,solution_path
+1,"Two Sum",Hashing,Python,Hashing/0001-two-sum.py
+2,"Add Two Numbers",Linked-List,Python,Linked-List/0002-add-two-numbers.py
+3,"Longest Substring Without Repeating Characters",Sliding-Window,Python,Sliding-Window/0003-longest-substring-without-repeating-characters.py
+4,"Median of Two Sorted Arrays",Binary-Search,Python,Binary-Search/0004-median-of-two-sorted-arrays.py
+5,"Longest Palindromic Substring",Strings,Python,Strings/0005-longest-palindromic-substring.py
+6,"Zigzag Conversion",Strings,Python,Strings/0006-zigzag-conversion.py
+7,"Reverse Integer",Math,Python,Math/0007-reverse-integer.py
+8,"String to Integer (atoi)",Strings,Python,Strings/0008-string-to-integer-atoi.py
+9,"Palindrome Number",Math,Python,Math/0009-palindrome-number.py
+10,"Regular Expression Matching",Dynamic-Programming,Python,Dynamic-Programming/0010-regular-expression-matching.py
+11,"Container With Most Water",Two-Pointers,Python,Two-Pointers/0011-container-with-most-water.py
+12,"Integer to Roman",Math,Python,Math/0012-integer-to-roman.py
+13,"Roman to Integer",Math,Python,Math/0013-roman-to-integer.py
+14,"Longest Common Prefix",Strings,Python,Strings/0014-longest-common-prefix.py
+15,"3Sum",Two-Pointers,Python,Two-Pointers/0015-3sum.py
+16,"3Sum Closest",Two-Pointers,Python,Two-Pointers/0016-3sum-closest.py
+17,"Letter Combinations of a Phone Number",Backtracking,Python,Backtracking/0017-letter-combinations-of-a-phone-number.py
+18,"4Sum",Two-Pointers,Python,Two-Pointers/0018-4sum.py
 19,"Remove Nth Node From End of List",Linked-List,Python,Linked-List/0019-remove-nth-node-from-end-of-list.py
 20,"Valid Parentheses",Stack,Python,Stack/0020-valid-parentheses.py
 21,"Merge Two Sorted Lists",Linked-List,Python,Linked-List/0021-merge-two-sorted-lists.py
@@ -12,6 +30,7 @@ problem_number,problem_title,topic,language,solution_path
 29,"Divide Two Integers",Bit-Manipulation,Python,Bit-Manipulation/0029-divide-two-integers.py
 30,"Substring with Concatenation of All Words",Sliding-Window,Python,Sliding-Window/0030-substring-with-concatenation-of-all-words.py
 31,"Next Permutation",Arrays,Python,Arrays/0031-next-permutation.py
+32,"Longest Valid Parentheses",Stack,Python,Stack/0032-longest-valid-parentheses.py
 33,"Search in Rotated Sorted Array",Binary-Search,Python,Binary-Search/0033-search-in-rotated-sorted-array.py
 34,"Find First and Last Position of Element in Sorted Array",Binary-Search,Python,Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array.py
 35,"Search Insert Position",Binary-Search,Python,Binary-Search/0035-search-insert-position.py
@@ -23,6 +42,9 @@ problem_number,problem_title,topic,language,solution_path
 41,"First Missing Positive",Arrays,Python,Arrays/0041-first-missing-positive.py
 42,"Trapping Rain Water",Two-Pointers,Python,Two-Pointers/0042-trapping-rain-water.py
 43,"Multiply Strings",Math,Python,Math/0043-multiply-strings.py
+224,"Basic Calculator",Stack,Python,Stack/0224-basic-calculator.py
+462,"Minimum Moves to Equal Array Elements II",Sorting,Python,Sorting/0462-minimum-moves-to-equal-array-elements-ii.py
+1201,"Ugly Number III",Binary-Search,Python,Binary-Search/1201-ugly-number-iii.py
 1202,"Smallest String With Swaps",Disjoint-Set-Union,Python,Disjoint-Set-Union/1202-smallest-string-with-swaps.py
 1203,"Sort Items by Groups Respecting Dependencies",Graphs,Python,Graphs/1203-sort-items-by-groups-respecting-dependencies.py
 1352,"Product of the Last K Numbers",Design,Python,Design/1352-product-of-the-last-k-numbers.py
@@ -35,15 +57,16 @@ problem_number,problem_title,topic,language,solution_path
 2295,"Replace Elements in an Array",Hashing,Python,Hashing/2295-replace-elements-in-an-array.py
 2301,"Match Substring After Replacement",Strings,Python,Strings/2301-match-substring-after-replacement.py
 2567,"Minimum Score by Changing Two Elements",Sorting,Python,Sorting/2567-minimum-score-by-changing-two-elements.py
+2914,"Minimum Number of Changes to Make Binary String Beautiful",Strings,Python,Strings/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py
 3041,"Maximize Consecutive Elements in an Array",Greedy,Python,Greedy/3041-maximize-consecutive-elements-in-an-array.py
 3331,"Find Subtree Sizes After Changes",Trees,Python,Trees/3331-find-subtree-sizes-after-changes.py
 3360,"Stone Removal Game",Math,Python,Math/3360-stone-removal-game.py
 3411,"Maximum Subarray With Equal Products",Arrays,Python,Arrays/3411-maximum-subarray-with-equal-products.py
 3561,"Resulting String After Adjacent Removals",Strings,Python,Strings/3561-resulting-string-after-adjacent-removals.py
 3732,"Maximum Product of Three Elements After One Replacement",Arrays,Python,Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py
+3736,"Minimum Moves to Equal Array Elements III",Arrays,Python,Arrays/3736-minimum-moves-to-equal-array-elements-iii.py
 3884,"First Matching Character From Both Ends",Strings,Python,Strings/3884-first-matching-character-from-both-ends.py
 3934,"Smallest Unique Subarray",Arrays,Python,Arrays/3934-smallest-unique-subarray.py
 3946,"Maximum Number of Items From Sale I",Greedy,Python,Greedy/3946-maximum-number-of-items-from-sale-i.py
 3947,"Maximum Number of Items From Sale II",Greedy,Python,Greedy/3947-maximum-number-of-items-from-sale-ii.py
 3983,"Subsequence After One Replacement",Dynamic-Programming,Python,Dynamic-Programming/3983-subsequence-after-one-replacement.py
-3,"Longest Substring Without Repeating Characters",Sliding-Window,Python,Sliding-Window/0003-longest-substring-without-repeating-characters.py
