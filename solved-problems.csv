@@ -70,3 +70,5 @@ problem_number,problem_title,topic,language,solution_path
 3946,"Maximum Number of Items From Sale I",Greedy,Python,Greedy/3946-maximum-number-of-items-from-sale-i.py
 3947,"Maximum Number of Items From Sale II",Greedy,Python,Greedy/3947-maximum-number-of-items-from-sale-ii.py
 3983,"Subsequence After One Replacement",Dynamic-Programming,Python,Dynamic-Programming/3983-subsequence-after-one-replacement.py
+44,"Wildcard Matching",Dynamic-Programming,Python,Dynamic-Programming/0044-wildcard-matching.py
+1844,"Replace All Digits with Characters",Strings,Python,Strings/1844-replace-all-digits-with-characters.py
