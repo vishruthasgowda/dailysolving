@@ -72,3 +72,5 @@ problem_number,problem_title,topic,language,solution_path
 3983,"Subsequence After One Replacement",Dynamic-Programming,Python,Dynamic-Programming/3983-subsequence-after-one-replacement.py
 44,"Wildcard Matching",Dynamic-Programming,Python,Dynamic-Programming/0044-wildcard-matching.py
 1844,"Replace All Digits with Characters",Strings,Python,Strings/1844-replace-all-digits-with-characters.py
+45,"Jump Game II",Greedy,Python,Greedy/0045-jump-game-ii.py
+2088,"Count Fertile Pyramids in a Land",Dynamic-Programming,Python,Dynamic-Programming/2088-count-fertile-pyramids-in-a-land.py
