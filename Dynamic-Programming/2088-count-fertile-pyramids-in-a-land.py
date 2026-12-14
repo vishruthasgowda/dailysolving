@@ -15,9 +15,7 @@ class Solution:
                         if i == m - 1 or j == 0 or j == n - 1:
                             cur[j] = 1
                         else:
-                            cur[j] = 1 + min(
-                                prev[j - 1], prev[j], prev[j + 1]
-                            )
+                            cur[j] = 1 + min(prev[j - 1], prev[j], prev[j + 1])
                         total += cur[j] - 1
                 prev = cur
 
