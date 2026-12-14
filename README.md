@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **73 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **75 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **73 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **73** |
+| Total solutions | **75** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -96,6 +96,7 @@ dailysolving/
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Two-Pointers | Python | [View](Two-Pointers/0042-trapping-rain-water.py) |
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Math | Python | [View](Math/0043-multiply-strings.py) |
 | 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Dynamic-Programming | Python | [View](Dynamic-Programming/0044-wildcard-matching.py) |
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Greedy | Python | [View](Greedy/0045-jump-game-ii.py) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -105,6 +106,7 @@ dailysolving/
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Python | [View](Design/1357-apply-discount-every-n-orders.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/2076-process-restricted-friend-requests.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Greedy | Python | [View](Greedy/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
+| 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Dynamic-Programming | Python | [View](Dynamic-Programming/2088-count-fertile-pyramids-in-a-land.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Graphs | Python | [View](Graphs/2097-valid-arrangement-of-pairs.py) |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-a-s-appears-before-all-b-s/) | Strings | Python | [View](Strings/2124-check-if-all-as-appears-before-all-bs.py) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Prefix-Sum | Python | [View](Prefix-Sum/2256-minimum-average-difference.py) |
