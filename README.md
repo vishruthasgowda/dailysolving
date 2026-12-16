@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **77 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **79 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **77 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **77** |
+| Total solutions | **79** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -154,3 +154,6 @@ Replace the example path with the solution you want to run. Most files use the L
 ---
 
 *Consistent practice. Clear solutions. Continuous improvement.*
+
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
+| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
