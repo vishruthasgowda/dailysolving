@@ -74,4 +74,4 @@ problem_number,problem_title,topic,language,solution_path
 1844,"Replace All Digits with Characters",Strings,Python,Strings/1844-replace-all-digits-with-characters.py
 45,"Jump Game II",Greedy,Python,Greedy/0045-jump-game-ii.py
 2088,"Count Fertile Pyramids in a Land",Dynamic-Programming,Python,Dynamic-Programming/2088-count-fertile-pyramids-in-a-land.py\n1992,"Find All Groups of Farmland",Arrays,Python,Arrays/1992-find-all-groups-of-farmland.py
-46,"Permutations",Backtracking,Python,Backtracking/0046-permutations.py
+46,"Permutations",Backtracking,Python,Backtracking/0046-permutations.py\n3738,"Longest Non-Decreasing Subarray After Replacing at Most One Element",Arrays,Python,Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py\n47,"Permutations II",Backtracking,Python,Backtracking/0047-permutations-ii.py\n
