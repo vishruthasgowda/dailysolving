@@ -98,6 +98,7 @@ dailysolving/
 | 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Dynamic-Programming | Python | [View](Dynamic-Programming/0044-wildcard-matching.py) |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Greedy | Python | [View](Greedy/0045-jump-game-ii.py) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Backtracking | Python | [View](Backtracking/0046-permutations.py) |
+| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -105,6 +106,8 @@ dailysolving/
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Graphs | Python | [View](Graphs/1203-sort-items-by-groups-respecting-dependencies.py) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Design | Python | [View](Design/1352-product-of-the-last-k-numbers.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Python | [View](Design/1357-apply-discount-every-n-orders.py) |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | Python | [View](Strings/1844-replace-all-digits-with-characters.py) |
+| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Arrays | Python | [View](Arrays/1992-find-all-groups-of-farmland.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/2076-process-restricted-friend-requests.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Greedy | Python | [View](Greedy/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Dynamic-Programming | Python | [View](Dynamic-Programming/2088-count-fertile-pyramids-in-a-land.py) |
@@ -122,16 +125,12 @@ dailysolving/
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Strings | Python | [View](Strings/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays | Python | [View](Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Arrays | Python | [View](Arrays/3736-minimum-moves-to-equal-array-elements-iii.py) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Strings | Python | [View](Strings/3884-first-matching-character-from-both-ends.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Arrays | Python | [View](Arrays/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Greedy | Python | [View](Greedy/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | Python | [View](Greedy/3947-maximum-number-of-items-from-sale-ii.py) |
-| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Arrays | Python | [View](Arrays/1992-find-all-groups-of-farmland.py) |
-| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | Python | [View](Strings/1844-replace-all-digits-with-characters.py) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3983-subsequence-after-one-replacement.py) |
-
-| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
-| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
 
 ## Run Locally
 
