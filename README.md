@@ -130,6 +130,9 @@ dailysolving/
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | Python | [View](Strings/1844-replace-all-digits-with-characters.py) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3983-subsequence-after-one-replacement.py) |
 
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
+| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
+
 ## Run Locally
 
 ```bash
@@ -155,5 +158,3 @@ Replace the example path with the solution you want to run. Most files use the L
 
 *Consistent practice. Clear solutions. Continuous improvement.*
 
-| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
-| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
