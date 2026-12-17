@@ -98,7 +98,8 @@ dailysolving/
 | 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Dynamic-Programming | Python | [View](Dynamic-Programming/0044-wildcard-matching.py) |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Greedy | Python | [View](Greedy/0045-jump-game-ii.py) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Backtracking | Python | [View](Backtracking/0046-permutations.py) |
-| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |\n| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Arrays | Python | [View](Arrays/0048-rotate-image.py) |
+| 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Arrays | Python | [View](Arrays/0048-rotate-image.py) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -125,7 +126,8 @@ dailysolving/
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Strings | Python | [View](Strings/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays | Python | [View](Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Arrays | Python | [View](Arrays/3736-minimum-moves-to-equal-array-elements-iii.py) |
-| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |\n| 3872 | [Longest Arithmetic Sequence After Changing at Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Arrays | Python | [View](Arrays/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Arrays | Python | [View](Arrays/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
+| 3872 | [Longest Arithmetic Sequence After Changing at Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Arrays | Python | [View](Arrays/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Strings | Python | [View](Strings/3884-first-matching-character-from-both-ends.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Arrays | Python | [View](Arrays/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Greedy | Python | [View](Greedy/3946-maximum-number-of-items-from-sale-i.py) |
