@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **81 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **83 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **81 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **81** |
+| Total solutions | **83** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -100,6 +100,7 @@ dailysolving/
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Backtracking | Python | [View](Backtracking/0046-permutations.py) |
 | 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Arrays | Python | [View](Arrays/0048-rotate-image.py) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Hashing | Python | [View](Hashing/0049-group-anagrams.py) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -123,6 +124,7 @@ dailysolving/
 | 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Trees | Python | [View](Trees/3331-find-subtree-sizes-after-changes.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Math | Python | [View](Math/3360-stone-removal-game.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Arrays | Python | [View](Arrays/3411-maximum-subarray-with-equal-products.py) |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3500-minimum-cost-to-divide-array-into-subarrays.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Strings | Python | [View](Strings/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Arrays | Python | [View](Arrays/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Arrays | Python | [View](Arrays/3736-minimum-moves-to-equal-array-elements-iii.py) |
