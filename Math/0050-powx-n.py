@@ -1,14 +1,11 @@
 class Solution:
     def myPow(self, x: float, n: int) -> float:
-        if n < 0:
-            x = 1 / x
-            n = -n
-
+        e = -n if n < 0 else n
         result = 1.0
-        while n:
-            if n & 1:
-                result *= x
-            x *= x
-            n >>= 1
-
-        return result
+        base = x
+        while e:
+            if e & 1:
+                result *= base
+            base *= base
+            e >>= 1
+        return 1 / result if n < 0 else result
