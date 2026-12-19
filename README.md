@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **83 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **85 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **83 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **83** |
+| Total solutions | **85** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -101,6 +101,7 @@ dailysolving/
 | 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Backtracking | Python | [View](Backtracking/0047-permutations-ii.py) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Arrays | Python | [View](Arrays/0048-rotate-image.py) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Hashing | Python | [View](Hashing/0049-group-anagrams.py) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Math | Python | [View](Math/0050-powx-n.py) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -109,6 +110,7 @@ dailysolving/
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Design | Python | [View](Design/1352-product-of-the-last-k-numbers.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Python | [View](Design/1357-apply-discount-every-n-orders.py) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | Python | [View](Strings/1844-replace-all-digits-with-characters.py) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Strings | Python | [View](Strings/1961-check-if-string-is-a-prefix-of-array.py) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Arrays | Python | [View](Arrays/1992-find-all-groups-of-farmland.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/2076-process-restricted-friend-requests.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Greedy | Python | [View](Greedy/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
