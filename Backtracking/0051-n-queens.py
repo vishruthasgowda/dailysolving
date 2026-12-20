@@ -8,9 +8,7 @@ class Solution:
 
         def backtrack(r):
             if r == n:
-                res.append(
-                    ["." * c + "Q" + "." * (n - c - 1) for c in placement]
-                )
+                res.append(["." * c + "Q" + "." * (n - c - 1) for c in placement])
                 return
 
             for c in range(n):
