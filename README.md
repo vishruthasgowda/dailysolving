@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **85 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **87 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **85 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **85** |
+| Total solutions | **87** |
 | Language | Python 3 |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -102,6 +102,7 @@ dailysolving/
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Arrays | Python | [View](Arrays/0048-rotate-image.py) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Hashing | Python | [View](Hashing/0049-group-anagrams.py) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Math | Python | [View](Math/0050-powx-n.py) |
+| 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Backtracking | Python | [View](Backtracking/0051-n-queens.py) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -115,6 +116,7 @@ dailysolving/
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Disjoint-Set-Union | Python | [View](Disjoint-Set-Union/2076-process-restricted-friend-requests.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Greedy | Python | [View](Greedy/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Dynamic-Programming | Python | [View](Dynamic-Programming/2088-count-fertile-pyramids-in-a-land.py) |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Stack | Python | [View](Stack/2104-sum-of-subarray-ranges.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Graphs | Python | [View](Graphs/2097-valid-arrangement-of-pairs.py) |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-a-s-appears-before-all-b-s/) | Strings | Python | [View](Strings/2124-check-if-all-as-appears-before-all-bs.py) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Prefix-Sum | Python | [View](Prefix-Sum/2256-minimum-average-difference.py) |
