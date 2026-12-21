@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **87 Python 3 solutions** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **89 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,8 +12,8 @@ A curated collection of **87 Python 3 solutions** to LeetCode problems, organize
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **87** |
-| Language | Python 3 |
+| Total solutions | **89** |
+| Languages | Python 3, Java |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
 | File naming | Problem number and kebab-case title |
@@ -103,6 +103,7 @@ dailysolving/
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Hashing | Python | [View](Hashing/0049-group-anagrams.py) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Math | Python | [View](Math/0050-powx-n.py) |
 | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Backtracking | Python | [View](Backtracking/0051-n-queens.py) |
+| 52 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Backtracking | Java | [View](Backtracking/0052-n-queens-ii.java) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
@@ -138,6 +139,7 @@ dailysolving/
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Arrays | Python | [View](Arrays/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Greedy | Python | [View](Greedy/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Greedy | Python | [View](Greedy/3947-maximum-number-of-items-from-sale-ii.py) |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Dynamic-Programming | Python | [View](Dynamic-Programming/2060-check-if-an-original-string-exists-given-two-encoded-strings.py) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3983-subsequence-after-one-replacement.py) |
 
 ## Run Locally
