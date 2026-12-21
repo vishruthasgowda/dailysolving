@@ -86,3 +86,5 @@ problem_number,problem_title,topic,language,solution_path
 3946,"Maximum Number of Items From Sale I","Greedy","Python","Greedy/3946-maximum-number-of-items-from-sale-i.py"
 3947,"Maximum Number of Items From Sale II","Greedy","Python","Greedy/3947-maximum-number-of-items-from-sale-ii.py"
 3983,"Subsequence After One Replacement","Dynamic-Programming","Python","Dynamic-Programming/3983-subsequence-after-one-replacement.py"
+52,"N-Queens II","Backtracking","Java","Backtracking/0052-n-queens-ii.java"
+2060,"Check if an Original String Exists Given Two Encoded Strings","Dynamic-Programming","Python","Dynamic-Programming/2060-check-if-an-original-string-exists-given-two-encoded-strings.py"
