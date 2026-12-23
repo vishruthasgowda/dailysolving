@@ -90,3 +90,5 @@ problem_number,problem_title,topic,language,solution_path
 2060,"Check if an Original String Exists Given Two Encoded Strings","Dynamic-Programming","Python","Dynamic-Programming/2060-check-if-an-original-string-exists-given-two-encoded-strings.py"
 3545,"Minimum Deletions for at Most K Distinct Characters","Hashing","Python","Hashing/3545-minimum-deletions-for-at-most-k-distinct-characters.py"
 53,"Maximum Subarray","Arrays","Java","Arrays/0053-maximum-subarray.java"
+54,"Spiral Matrix","Arrays","Java","Arrays/0054-spiral-matrix.java"
+2262,"Total Appeal of a String","Strings","Java","Strings/2262-total-appeal-of-a-string.java"
