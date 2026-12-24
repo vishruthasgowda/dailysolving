@@ -92,3 +92,4 @@ problem_number,problem_title,topic,language,solution_path
 53,"Maximum Subarray","Arrays","Java","Arrays/0053-maximum-subarray.java"
 54,"Spiral Matrix","Arrays","Java","Arrays/0054-spiral-matrix.java"
 2262,"Total Appeal of a String","Strings","Java","Strings/2262-total-appeal-of-a-string.java"
+55,"Jump Game","Greedy","Java","Greedy/0055-jump-game.java"
