@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **93 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **94 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **93 solutions across Python 3 and Java** to LeetCode pr
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **93** |
+| Total solutions | **94** |
 | Languages | Python 3, Java |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -106,6 +106,7 @@ dailysolving/
 | 52 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Backtracking | Java | [View](Backtracking/0052-n-queens-ii.java) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Arrays | Java | [View](Arrays/0053-maximum-subarray.java) |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Arrays | Java | [View](Arrays/0054-spiral-matrix.java) |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Greedy | Java | [View](Greedy/0055-jump-game.java) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [View](Stack/0224-basic-calculator.py) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [View](Sorting/0462-minimum-moves-to-equal-array-elements-ii.py) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Binary-Search | Python | [View](Binary-Search/1201-ugly-number-iii.py) |
