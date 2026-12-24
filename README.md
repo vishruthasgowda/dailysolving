@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **94 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **95 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **94 solutions across Python 3 and Java** to LeetCode pr
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **94** |
+| Total solutions | **95** |
 | Languages | Python 3, Java |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -146,6 +146,7 @@ dailysolving/
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Dynamic-Programming | Python | [View](Dynamic-Programming/2060-check-if-an-original-string-exists-given-two-encoded-strings.py) |
 | 2262 | [Total Appeal of a String](https://leetcode.com/problems/total-appeal-of-a-string/) | Strings | Java | [View](Strings/2262-total-appeal-of-a-string.java) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3983-subsequence-after-one-replacement.py) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math | Java | [View](Math/0319-bulb-switcher.java) |
 
 ## Run Locally
 
