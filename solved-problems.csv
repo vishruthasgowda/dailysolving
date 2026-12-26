@@ -95,3 +95,4 @@ problem_number,problem_title,topic,language,solution_path
 55,"Jump Game","Greedy","Java","Greedy/0055-jump-game.java"
 319,"Bulb Switcher","Math","Java","Math/0319-bulb-switcher.java"
 672,"Bulb Switcher II","Math","Java","Math/0672-bulb-switcher-ii.java"
+3842,"Toggle Light Bulbs","Arrays","Java","Arrays/3842-toggle-light-bulbs.java"
