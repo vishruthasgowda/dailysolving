@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-A curated collection of **96 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
+A curated collection of **97 solutions across Python 3 and Java** to LeetCode problems, organized by problem-solving topic. Each solution is kept in its own file, with consistent naming and direct links from this index.
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3"></a>
@@ -12,7 +12,7 @@ A curated collection of **96 solutions across Python 3 and Java** to LeetCode pr
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **96** |
+| Total solutions | **97** |
 | Languages | Python 3, Java |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -148,6 +148,7 @@ dailysolving/
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Dynamic-Programming | Python | [View](Dynamic-Programming/3983-subsequence-after-one-replacement.py) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math | Java | [View](Math/0319-bulb-switcher.java) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Math | Java | [View](Math/0672-bulb-switcher-ii.java) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Arrays | Java | [View](Arrays/3842-toggle-light-bulbs.java) |
 
 ## Run Locally
 
@@ -173,4 +174,3 @@ Replace the example path with the solution you want to run. Most files use the L
 ---
 
 *Consistent practice. Clear solutions. Continuous improvement.*
-
