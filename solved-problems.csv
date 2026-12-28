@@ -97,3 +97,4 @@ problem_number,problem_title,topic,language,solution_path
 672,"Bulb Switcher II","Math","Java","Math/0672-bulb-switcher-ii.java"
 3842,"Toggle Light Bulbs","Arrays","Java","Arrays/3842-toggle-light-bulbs.java"
 3894,"Traffic Signal Color","Conditionals","Java","Conditionals/3894-traffic-signal-color.java"
+3964,"Minimum Lights to Illuminate a Road","Greedy","Java","Greedy/3964-minimum-lights-to-illuminate-a-road.java"
