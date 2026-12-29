@@ -152,7 +152,6 @@ dailysolving/
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Arrays | Java | [View](Arrays/3842-toggle-light-bulbs.java) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Conditionals | Java | [View](Conditionals/3894-traffic-signal-color.java) |
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Greedy | Java | [View](Greedy/3964-minimum-lights-to-illuminate-a-road.java) |
-
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Graphs | Java | [View](Graphs/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 
 ## Run Locally
