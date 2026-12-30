@@ -99,3 +99,4 @@ problem_number,problem_title,topic,language,solution_path
 3894,"Traffic Signal Color","Conditionals","Java","Conditionals/3894-traffic-signal-color.java"
 3964,"Minimum Lights to Illuminate a Road","Greedy","Java","Greedy/3964-minimum-lights-to-illuminate-a-road.java"
 3530,"Maximum Profit from Valid Topological Order in DAG","Graphs","Java","Graphs/3530-maximum-profit-from-valid-topological-order-in-dag.java"
+2053,"Kth Distinct String in an Array","Hashing","Java","Hashing/2053-kth-distinct-string-in-an-array.java"
