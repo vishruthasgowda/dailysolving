@@ -12,7 +12,7 @@ A curated collection of **100 solutions across Python 3 and Java** to LeetCode p
 
 | Metric | Value |
 |---|---:|
-| Total solutions | **101** |
+| Total solutions | **102** |
 | Languages | Python 3, Java |
 | Platform | LeetCode |
 | Organization | Topic-wise folders |
@@ -154,6 +154,8 @@ dailysolving/
 | 3964 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Greedy | Java | [View](Greedy/3964-minimum-lights-to-illuminate-a-road.java) |
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Graphs | Java | [View](Graphs/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Hashing | Java | [View](Hashing/2053-kth-distinct-string-in-an-array.java) |
+
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Graphs | Java | [View](Graphs/1791-find-center-of-star-graph.java) |
 
 ## Run Locally
 
