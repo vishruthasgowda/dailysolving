@@ -1,21 +1,21 @@
 # LeetCode Solutions
 
-A topic-organized collection of **102 LeetCode solutions** implemented in **Python and Java**. This repository tracks my problem-solving practice, with each solution stored in a dedicated file and linked in the index below.
+A topic-organized collection of **103 LeetCode solutions** implemented in **Python and Java**. This repository tracks my problem-solving practice, with each solution stored in a dedicated file and linked in the index below.
 
 <p>
   <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/Platform-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode"></a>
   <img src="https://img.shields.io/badge/Python-89-3776AB?style=flat&logo=python&logoColor=white" alt="Python solutions">
   <img src="https://img.shields.io/badge/Java-13-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java solutions">
-  <img src="https://img.shields.io/badge/Solutions-102-success?style=flat" alt="Total solutions">
+  <img src="https://img.shields.io/badge/Solutions-103-success?style=flat" alt="Total solutions">
 </p>
 
 ## Repository at a glance
 
 | Detail | Count / Value |
 |---|---:|
-| Total solved problems | **102** |
+| Total solved problems | **103** |
 | Python solutions | **89** |
-| Java solutions | **13** |
+| Java solutions | **14** |
 | Topics covered | **21** |
 | Platform | LeetCode |
 
@@ -138,6 +138,7 @@ The index is sorted by LeetCode problem number. Select **Problem** to open the L
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Arrays | Java | [Solution](<Arrays/0054-spiral-matrix.java>) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Greedy | Java | [Solution](<Greedy/0055-jump-game.java>) |
 | 224 | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | Stack | Python | [Solution](<Stack/0224-basic-calculator.py>) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Binary-Search | Java | [Solution](<Binary-Search/0278-first-bad-version.java>) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Math | Java | [Solution](<Math/0319-bulb-switcher.java>) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Sorting | Python | [Solution](<Sorting/0462-minimum-moves-to-equal-array-elements-ii.py>) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Math | Java | [Solution](<Math/0672-bulb-switcher-ii.java>) |
