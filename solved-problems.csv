@@ -101,3 +101,4 @@ problem_number,problem_title,topic,language,solution_path
 3530,"Maximum Profit from Valid Topological Order in DAG","Graphs","Java","Graphs/3530-maximum-profit-from-valid-topological-order-in-dag.java"
 2053,"Kth Distinct String in an Array","Hashing","Java","Hashing/2053-kth-distinct-string-in-an-array.java"
 1791,"Find Center of Star Graph","Graphs","Java","Graphs/1791-find-center-of-star-graph.java"
+278,"First Bad Version","Binary-Search","Java","Binary-Search/0278-first-bad-version.java"
