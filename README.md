@@ -1,21 +1,21 @@
 # LeetCode Solutions
 
-A topic-organized collection of **103 LeetCode solutions** implemented in **Python and Java**. This repository tracks my problem-solving practice, with each solution stored in a dedicated file and linked in the index below.
+A topic-organized collection of **104 LeetCode solutions** implemented in **Python and Java**. This repository tracks my problem-solving practice, with each solution stored in a dedicated file and linked in the index below.
 
 <p>
   <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/Platform-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode"></a>
   <img src="https://img.shields.io/badge/Python-89-3776AB?style=flat&logo=python&logoColor=white" alt="Python solutions">
-  <img src="https://img.shields.io/badge/Java-13-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java solutions">
-  <img src="https://img.shields.io/badge/Solutions-103-success?style=flat" alt="Total solutions">
+  <img src="https://img.shields.io/badge/Java-15-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java solutions">
+  <img src="https://img.shields.io/badge/Solutions-104-success?style=flat" alt="Total solutions">
 </p>
 
 ## Repository at a glance
 
 | Detail | Count / Value |
 |---|---:|
-| Total solved problems | **103** |
+| Total solved problems | **104** |
 | Python solutions | **89** |
-| Java solutions | **14** |
+| Java solutions | **15** |
 | Topics covered | **21** |
 | Platform | LeetCode |
 
@@ -147,6 +147,7 @@ The index is sorted by LeetCode problem number. Select **Problem** to open the L
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Graphs | Python | [Solution](<Graphs/1203-sort-items-by-groups-respecting-dependencies.py>) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Design | Python | [Solution](<Design/1352-product-of-the-last-k-numbers.py>) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Design | Python | [Solution](<Design/1357-apply-discount-every-n-orders.py>) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Strings | Java | [Solution](<Strings/1796-second-largest-digit-in-a-string.java>) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Graphs | Java | [Solution](<Graphs/1791-find-center-of-star-graph.java>) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Strings | Python | [Solution](<Strings/1844-replace-all-digits-with-characters.py>) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Strings | Python | [Solution](<Strings/1961-check-if-string-is-a-prefix-of-array.py>) |
